@@ -207,7 +207,7 @@
 [filterOriginal]	eine	32253
 [filterOriginal]	jy	32173
 [filterOriginal]	cometh	32017
-[Japanese not found]	hydrogels	31916
+[filterOriginal]	hydrogels	31916
 [filterOriginal]	comme	31810
 [filterOriginal]	novo	31426
 [names]	han	31265
@@ -215,85 +215,38 @@
 [names]	dharma	31167
 [names]	fu	31136
 [filterOriginal]	sont	31086
-[Japanese not found]	photocatalytic	31076
-[Japanese not found]	affordances	31015
-[Japanese not found]	sulphate	31003
 [languages]	av	30987
-[Japanese not found]	doubtfully	30983
 [abbrevs]	va	30974
-[Japanese not found]	teleological	30919
-[Japanese not found]	unconditionally	30804
-[Japanese not found]	functionalities	30777
-[Japanese not found]	chakra	30744
-[Japanese not found]	intraoperative	30676
 [filterChemicals]	ga	30444
-[Japanese not found]	effectually	30402
-[Japanese not found]	demeanour	30390
-[Japanese not found]	sie	30347
-[Japanese not found]	hermeneutic	30300
-[Japanese not found]	prosocial	30294
-[Japanese not found]	feedstock	30225
-[Japanese not found]	abs	30090
+[filterOriginal]	sie	30347
+[filterOriginal]	abs	30090
 [badWords]	nigga	30025
-[Japanese not found]	projective	30012
-[Japanese not found]	eq	29963
+[filterOriginal]	eq	29963
 [abbrevs]	educ	29926
-[Japanese not found]	carbs	29844
-[Japanese not found]	podcast	29751
-[Japanese not found]	ey	29680
-[Japanese not found]	toolkit	29665
-[Japanese not found]	xxi	29638
+[filterOriginal]	ey	29680
+[filterOriginal]	xxi	29638
 [filterChemicals]	dy	29614
 [cities]	san	29590
-[Japanese not found]	esse	29395
-[Japanese not found]	histoire	29388
-[Japanese not found]	pneumoniae	29364
-[Japanese not found]	anisotropic	29351
-[Japanese not found]	xy	29305
+[filterOriginal]	esse	29395
+[filterOriginal]	histoire	29388
+[filterOriginal]	pneumoniae	29364
+[filterOriginal]	xy	29305
 [abbrevs]	comm	29286
 [filterChemicals]	fl	29265
-[Japanese not found]	ofthe	29231
-[Japanese not found]	resistivity	29230
-[Japanese not found]	legitimation	29198
-[Japanese not found]	unfavourable	29092
-[Japanese not found]	biogas	29080
-[Japanese not found]	encoder	29041
-[Japanese not found]	liposomes	29037
-[Japanese not found]	angiotensin	28995
-[Japanese not found]	sts	28987
-[Japanese not found]	autophagy	28986
+[filterOriginal]	ofthe	29231
+[filterOriginal]	sts	28987
 [languages]	ik	28966
-[Japanese not found]	nonzero	28965
 [languages]	yi	28932
-[Japanese not found]	kinematic	28913
-[Japanese not found]	einer	28903
+[filterOriginal]	einer	28903
 [languages]	lui	28897
-[Japanese not found]	adsorbent	28864
-[Japanese not found]	anisotropy	28856
-[Japanese not found]	aan	28810
+[filterOriginal]	aan	28810
 [filterChemicals]	eu	28776
-[Japanese not found]	accursed	28722
-[Japanese not found]	nt	28666
-[Japanese not found]	nanostructures	28641
+[filterOriginal]	nt	28666
 [abbrevs]	mal	28618
-[Japanese not found]	hysteresis	28608
-[Japanese not found]	synapsis	28569
-[Japanese not found]	gyrus	28538
-[Japanese not found]	interoperability	28503
-[Japanese not found]	scalability	28492
-[Japanese not found]	genomics	28431
-[Japanese not found]	neuropsychological	28415
-[Japanese not found]	papillary	28379
-[Japanese not found]	globalized	28369
 [cities]	jersey	28347
-[Japanese not found]	biofuels	28343
 [languages]	ja	28304
-[Japanese not found]	df	28278
-[Japanese not found]	empathic	28234
-[Japanese not found]	vulgaris	28158
-[Japanese not found]	diasporic	28149
-[Japanese not found]	comorbidities	28124
-[Japanese not found]	invariance	27969
+[filterOriginal]	df	28278
+[filterOriginal]	vulgaris	28158
 [names]	hee	27694
 [filterOriginal]	wid	27676
 [profanityWords]	fucker	27623
@@ -305,10 +258,10 @@
 [filterOriginal]	tha	27452
 [badWords]	clitoris	27366
 [names]	bei	27194
-[Japanese not found]	standardised	27167
-[Japanese not found]	mindedness	27012
+[filterOriginal]	standardised	27167
+[filterOriginal]	mindedness	27012
 [languages]	mai	26969
-[Japanese not found]	shifter	26945
+[filterOriginal]	shifter	26945
 [filterChemicals]	cl	26922
 [filterOriginal]	nach	26885
 [filterOriginal]	lookin	26845
@@ -323,122 +276,66 @@
 [filterOriginal]	ei	26661
 [filterOriginal]	jou	26646
 [filterOriginal]	vel	26632
-[Japanese not found]	characterisation	26623
+[filterOriginal]	characterisation	26623
 [names]	august	26617
 [filterOriginal]	somethin	26559
-[Japanese not found]	maximise	26528
+[filterOriginal]	maximise	26528
 [languages]	wo	26437
 [filterOriginal]	powiadam	26433
 [names]	val	26408
 [filterNumbers]	hundredth	26365
 [filterOriginal]	ci	26273
-[Japanese not found]	marginalised	26186
+[filterOriginal]	marginalised	26186
 [cities]	chile	26105
-[Japanese not found]	mobilisation	25869
+[filterOriginal]	mobilisation	25869
 [languages]	shi	25861
 [filterOriginal]	ent	25729
 [badWords]	dildo	25729
-[Japanese not found]	utilisation	25720
-[Japanese not found]	kindling	25672
-[Japanese not found]	maar	25657
-[Japanese not found]	unhelpful	25655
-[Japanese not found]	desorption	25590
+[filterOriginal]	utilisation	25720
+[filterOriginal]	maar	25657
 [filterChemicals]	fr	25536
 [filterChemicals]	cu	25527
-[Japanese not found]	immunotherapy	25526
-[Japanese not found]	infrastructural	25462
 [abbrevs]	loc	25449
-[Japanese not found]	commodification	25387
 [filterChemicals]	ge	25372
-[Japanese not found]	dey	25360
+[filterOriginal]	dey	25360
 [names]	sal	25347
-[Japanese not found]	sunt	25347
-[Japanese not found]	mafia	25330
-[Japanese not found]	hydrothermal	25317
-[Japanese not found]	thermally	25301
+[filterOriginal]	sunt	25347
 [badWords]	lovemaking	25297
-[Japanese not found]	perioperative	25291
 [cities]	sig	25263
-[Japanese not found]	pluralist	25199
-[Japanese not found]	distinctiveness	25155
-[Japanese not found]	nanofibers	25015
-[Japanese not found]	biosensors	24989
-[Japanese not found]	ther	24949
-[Japanese not found]	oxytocin	24888
+[filterOriginal]	ther	24949
 [names]	tom	24885
-[Japanese not found]	unfetter	24868
-[Japanese not found]	arrogantly	24823
-[Japanese not found]	preprocessing	24823
-[Japanese not found]	supercritical	24814
 [languages]	ko	24797
-[Japanese not found]	lysine	24795
-[Japanese not found]	exclusivity	24757
-[Japanese not found]	xxii	24753
-[Japanese not found]	yearold	24748
-[Japanese not found]	subspecies	24739
-[Japanese not found]	powerlessness	24728
-[Japanese not found]	stylize	24720
-[Japanese not found]	dr	24650
-[Japanese not found]	subnational	24618
-[Japanese not found]	bein	24610
-[Japanese not found]	counterfactual	24599
+[filterOriginal]	xxii	24753
+[filterOriginal]	yearold	24748
+[filterOriginal]	dr	24650
+[filterOriginal]	bein	24610
 [names]	yu	24579
-[Japanese not found]	sulcus	24577
-[Japanese not found]	wellknown	24572
-[Japanese not found]	distributional	24569
-[Japanese not found]	receivables	24503
-[Japanese not found]	contextualize	24470
+[filterOriginal]	wellknown	24572
 [names]	ul	24467
 [names]	nel	24464
 [abbrevs]	dir	24396
-[Japanese not found]	universalism	24387
 [names]	alle	24345
-[Japanese not found]	semantically	24281
-[Japanese not found]	posteriorly	24280
 [languages]	hai	24268
-[Japanese not found]	probiotic	24239
-[Japanese not found]	multilayer	24193
-[Japanese not found]	worriedly	24162
-[Japanese not found]	tickling	24142
-[Japanese not found]	mineralization	24029
-[Japanese not found]	biofuel	24005
 [names]	alla	23937
-[Japanese not found]	proactively	23913
 [Japanese not found]	laissez	23911
-[Japanese not found]	ap	23899
-[Japanese not found]	ef	23888
-[Japanese not found]	sociality	23836
+[filterOriginal]	ap	23899
+[filterOriginal]	ef	23888
 [names]	teddy	23767
 [cities]	pueblo	23757
-[Japanese not found]	mortem	23680
+[filterOriginal]	mortem	23680
 [languages]	gothic	23652
-[Japanese not found]	hydropower	23607
-[Japanese not found]	limbic	23604
-[Japanese not found]	noir	23604
+[filterOriginal]	noir	23604
 [cities]	este	23585
-[Japanese not found]	endoscopy	23578
-[Japanese not found]	wh	23546
+[filterOriginal]	wh	23546
 [languages]	ku	23542
-[Japanese not found]	wuz	23531
-[Japanese not found]	railings	23475
-[Japanese not found]	degli	23410
-[Japanese not found]	iff	23402
+[filterOriginal]	wuz	23531
+[filterOriginal]	degli	23410
+[filterOriginal]	iff	23402
 [filterChemicals]	ra	23312
-[Japanese not found]	mcg	23299
-[Japanese not found]	harmonization	23291
-[Japanese not found]	probiotics	23282
-[Japanese not found]	granuloma	23254
-[Japanese not found]	hydrogenation	23193
-[Japanese not found]	neoplasia	23189
-[Japanese not found]	aryl	23054
-[Japanese not found]	colonic	23027
-[Japanese not found]	insigne	22986
-[Japanese not found]	cerevisiae	22979
-[Japanese not found]	quinoa	22968
-[Japanese not found]	interconnectedness	22953
-[Japanese not found]	workpiece	22899
-[Japanese not found]	xxiii	22884
-[Japanese not found]	dishonour	22832
+[filterOriginal]	mcg	23299
+[filterOriginal]	insigne	22986
+[filterOriginal]	cerevisiae	22979
+[filterOriginal]	xxiii	22884
 [abbrevs]	ps	22830
 [Japanese not found]	radicalization	22814
 [Japanese not found]	legging	22810
