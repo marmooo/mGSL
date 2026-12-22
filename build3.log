@@ -512,240 +512,98 @@
 [languages]	ur	20038
 [Japanese not found]	diachronic	20033
 [Japanese not found]	wretchedness	20015
-[Japanese not found]	leur	19998
-[Japanese not found]	digitalization	19971
-[Japanese not found]	dyadic	19967
-[Japanese not found]	enim	19941
-[Japanese not found]	ea	19939
-[Japanese not found]	rectus	19913
-[Japanese not found]	concretely	19906
-[Japanese not found]	bu	19858
-[Japanese not found]	undesired	19851
-[Japanese not found]	aldosterone	19820
-[Japanese not found]	funders	19791
-[Japanese not found]	subarachnoid	19760
-[Japanese not found]	dura	19745
-[Japanese not found]	desalination	19740
-[Japanese not found]	unevenly	19736
-[Japanese not found]	privatisation	19726
-[Japanese not found]	thar	19719
-[Japanese not found]	objectification	19681
-[Japanese not found]	cingulate	19675
-[Japanese not found]	premodern	19674
-[Japanese not found]	biocompatibility	19670
+[filterOriginal]	leur	19998
+[filterOriginal]	enim	19941
+[filterOriginal]	ea	19939
+[filterOriginal]	bu	19858
+[filterOriginal]	privatisation	19726
+[filterOriginal]	thar	19719
 [abbrevs]	temp	19646
-[Japanese not found]	talkin	19630
+[filterOriginal]	talkin	19630
 [languages]	nn	19612
-[Japanese not found]	factorization	19601
-[Japanese not found]	coursework	19594
-[Japanese not found]	crypto	19575
-[Japanese not found]	impeller	19572
-[Japanese not found]	psychometric	19569
-[Japanese not found]	imaginings	19552
 [cities]	centurion	19534
 [names]	vida	19512
 [languages]	ro	19491
 [languages]	mer	19489
-[Japanese not found]	preset	19459
-[Japanese not found]	sein	19425
-[Japanese not found]	urbanism	19414
-[Japanese not found]	fulness	19409
-[Japanese not found]	embeddings	19406
+[filterOriginal]	sein	19425
+[filterOriginal]	fulness	19409
 [languages]	nr	19401
-[Japanese not found]	isotopic	19400
-[Japanese not found]	nervosa	19389
-[Japanese not found]	crowdsourcing	19371
+[filterOriginal]	nervosa	19389
 [filterChemicals]	pu	19343
-[Japanese not found]	pneumothorax	19329
-[Japanese not found]	paediatric	19324
-[Japanese not found]	revitalization	19322
-[Japanese not found]	peacebuilding	19315
-[Japanese not found]	etiam	19313
+[filterOriginal]	etiam	19313
 [languages]	sk	19294
-[Japanese not found]	toolbar	19294
-[Japanese not found]	impactful	19292
-[Japanese not found]	digitization	19271
-[Japanese not found]	dal	19254
-[Japanese not found]	pericardial	19210
+[filterOriginal]	dal	19254
 [names]	mana	19195
-[Japanese not found]	witted	19195
-[Japanese not found]	gameplay	19175
-[Japanese not found]	hyperglycemia	19134
-[Japanese not found]	hybridity	19125
-[Japanese not found]	intel	19116
-[Japanese not found]	erythematosus	19112
-[Japanese not found]	polyphenols	19111
-[Japanese not found]	ces	19078
+[filterOriginal]	witted	19195
+[filterOriginal]	intel	19116
+[filterOriginal]	erythematosus	19112
+[filterOriginal]	ces	19078
 [names]	fae	19077
-[Japanese not found]	dumbstruck	19075
-[Japanese not found]	intentioned	19074
-[Japanese not found]	categorised	19071
+[filterOriginal]	intentioned	19074
+[filterOriginal]	categorised	19071
 [cities]	wil	19063
 [Japanese not found]	hemolytic	19050
-[Japanese not found]	mitubag	19033
-[Japanese not found]	prosodic	19018
-[Japanese not found]	tant	19014
+[filterOriginal]	mitubag	19033
+[filterOriginal]	tant	19014
 [abbrevs]	hon	18988
-[Japanese not found]	teleportation	18945
-[Japanese not found]	ascites	18938
-[Japanese not found]	timelines	18932
-[Japanese not found]	occlusal	18922
-[Japanese not found]	realises	18921
-[Japanese not found]	soya	18902
-[Japanese not found]	dreg	18894
-[Japanese not found]	nanocrystals	18894
-[Japanese not found]	shifters	18883
-[Japanese not found]	analogical	18843
-[Japanese not found]	ity	18842
-[Japanese not found]	wie	18834
-[Japanese not found]	cisplatin	18823
-[Japanese not found]	disdainfully	18822
-[Japanese not found]	incrementally	18788
-[Japanese not found]	thinkin	18774
-[Japanese not found]	tsk	18753
-[Japanese not found]	photonic	18749
-[Japanese not found]	anionic	18740
+[filterOriginal]	realises	18921
+[filterOriginal]	dreg	18894
+[filterOriginal]	shifters	18883
+[filterOriginal]	ity	18842
+[filterOriginal]	wie	18834
+[filterOriginal]	thinkin	18774
+[filterOriginal]	tsk	18753
 [abbrevs]	ia	18736
-[Japanese not found]	typologies	18729
-[Japanese not found]	bandgap	18726
-[Japanese not found]	oedema	18713
-[Japanese not found]	bitcoin	18709
-[Japanese not found]	audibly	18696
-[Japanese not found]	bioremediation	18626
-[Japanese not found]	physicality	18608
 [names]	sua	18602
-[Japanese not found]	postsecondary	18597
-[Japanese not found]	cuando	18586
-[Japanese not found]	surrogacy	18584
-[Japanese not found]	uit	18584
-[Japanese not found]	fiow	18582
+[filterOriginal]	cuando	18586
+[filterOriginal]	uit	18584
+[filterOriginal]	fiow	18582
 [names]	tad	18572
-[Japanese not found]	moi	18555
-[Japanese not found]	vu	18555
-[Japanese not found]	mechanization	18551
-[Japanese not found]	reframing	18529
-[Japanese not found]	humeral	18510
-[Japanese not found]	uni	18510
+[filterOriginal]	moi	18555
+[filterOriginal]	vu	18555
+[filterOriginal]	uni	18510
 [languages]	dz	18509
-[Japanese not found]	mischievously	18505
-[Japanese not found]	politicization	18487
-[Japanese not found]	ulcerative	18480
 [badWords]	motherfucker	18476
-[Japanese not found]	constructivism	18450
-[Japanese not found]	mesoporous	18432
-[Japanese not found]	visualisation	18425
+[filterOriginal]	visualisation	18425
 [languages]	cv	18414
 [Japanese not found]	smilingly	18413
 [badWords]	cumming	18388
-[Japanese not found]	puede	18360
-[Japanese not found]	fantastical	18358
-[Japanese not found]	permittivity	18356
-[Japanese not found]	reinterpretation	18354
-[Japanese not found]	haue	18336
-[Japanese not found]	viscoelastic	18335
-[Japanese not found]	mycorrhizal	18332
-[Japanese not found]	politique	18328
-[Japanese not found]	cette	18310
-[Japanese not found]	asymptotically	18286
-[Japanese not found]	nonnegative	18266
+[filterOriginal]	puede	18360
+[filterOriginal]	haue	18336
+[filterOriginal]	politique	18328
+[filterOriginal]	cette	18310
 [abbrevs]	rec	18262
-[Japanese not found]	interactivity	18257
-[Japanese not found]	signifiers	18249
 [filterChemicals]	mn	18246
-[Japanese not found]	multilayered	18245
-[Japanese not found]	factly	18233
-[Japanese not found]	cryptocurrencies	18226
-[Japanese not found]	discretization	18220
-[Japanese not found]	programmable	18198
-[Japanese not found]	brachial	18182
-[Japanese not found]	contracture	18146
-[Japanese not found]	exegetical	18138
-[Japanese not found]	disulfide	18137
-[Japanese not found]	virtualization	18132
-[Japanese not found]	psychical	18129
-[Japanese not found]	antiinflammatory	18121
-[Japanese not found]	alk	18114
-[Japanese not found]	corticosteroid	18107
-[Japanese not found]	hun	18104
-[Japanese not found]	unsteadily	18076
-[Japanese not found]	mentorship	18073
+[filterOriginal]	factly	18233
+[filterOriginal]	alk	18114
+[filterOriginal]	hun	18104
 [languages]	bas	18071
 [abbrevs]	repr	18067
-[Japanese not found]	phenyl	18051
-[Japanese not found]	colourless	18046
-[Japanese not found]	whiteboard	18039
-[Japanese not found]	hepatocytes	18028
-[Japanese not found]	sullenly	18020
-[Japanese not found]	boson	18015
 [names]	rune	17977
-[Japanese not found]	attitudinal	17950
-[Japanese not found]	decoupling	17947
-[Japanese not found]	proteomics	17942
-[Japanese not found]	rhizosphere	17940
-[Japanese not found]	bloggers	17936
-[Japanese not found]	eigenvectors	17927
-[Japanese not found]	redefinition	17925
-[Japanese not found]	liberalisation	17923
+[filterOriginal]	liberalisation	17923
 [names]	ze	17918
-[Japanese not found]	bce	17913
+[filterOriginal]	bce	17913
 [names]	nemesis	17904
-[Japanese not found]	plc	17880
+[filterOriginal]	plc	17880
 [Japanese not found]	reformulation	17878
-[Japanese not found]	cyberbullying	17877
-[Japanese not found]	tunable	17860
-[Japanese not found]	biochar	17830
-[Japanese not found]	latte	17822
-[Japanese not found]	dimethyl	17820
-[Japanese not found]	thro	17799
-[Japanese not found]	monarchical	17791
-[Japanese not found]	intertextual	17783
-[Japanese not found]	proteinuria	17765
-[Japanese not found]	facies	17750
-[Japanese not found]	reuptake	17747
+[filterOriginal]	thro	17799
+[filterOriginal]	facies	17750
 [cities]	tyre	17743
-[Japanese not found]	hedonic	17718
-[Japanese not found]	benthic	17704
-[Japanese not found]	collectivity	17704
-[Japanese not found]	ese	17688
-[Japanese not found]	hydrochloric	17683
-[Japanese not found]	optimality	17665
-[Japanese not found]	xxv	17643
+[filterOriginal]	ese	17688
+[filterOriginal]	xxv	17643
 [cities]	tak	17635
-[Japanese not found]	biomolecules	17626
-[Japanese not found]	pantheon	17612
-[Japanese not found]	memes	17609
-[Japanese not found]	rheological	17608
-[Japanese not found]	postoperatively	17603
 [abbrevs]	mss	17602
-[Japanese not found]	selfie	17600
-[Japanese not found]	fearlessly	17592
-[Japanese not found]	superconducting	17589
-[Japanese not found]	muy	17568
-[Japanese not found]	conceptualisation	17564
+[filterOriginal]	muy	17568
+[filterOriginal]	conceptualisation	17564
 [names]	sion	17526
-[Japanese not found]	clonal	17514
-[Japanese not found]	syn	17512
-[Japanese not found]	ments	17492
-[Japanese not found]	stents	17483
-[Japanese not found]	estoppel	17463
-[Japanese not found]	irradiance	17455
-[Japanese not found]	glial	17452
+[filterOriginal]	syn	17512
+[filterOriginal]	ments	17492
 [languages]	kom	17452
-[Japanese not found]	landless	17442
-[Japanese not found]	spatio	17418
+[filterOriginal]	spatio	17418
 [abbrevs]	lang	17411
-[Japanese not found]	industrialisation	17404
-[Japanese not found]	equalization	17367
+[filterOriginal]	industrialisation	17404
 [names]	mir	17341
-[Japanese not found]	knowest	17308
-[Japanese not found]	medially	17302
-[Japanese not found]	zeolite	17301
-[Japanese not found]	predication	17284
-[Japanese not found]	marginalize	17261
-[Japanese not found]	aliphatic	17256
-[Japanese not found]	gamification	17234
-[Japanese not found]	summative	17223
-[Japanese not found]	headscarf	17211
+[filterOriginal]	knowest	17308
 [Japanese not found]	voxel	17191
 [Japanese not found]	bioreactor	17172
 [Japanese not found]	plugin	17165
