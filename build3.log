@@ -127,7 +127,6 @@
 [filterOriginal]	ek	47355
 [filterOriginal]	wat	47032
 [filterOriginal]	vir	46076
-[Japanese not found]	maxillary	45930
 [filterOriginal]	xvii	45905
 [filterOriginal]	ck	45863
 [abbrevs]	mon	45454
@@ -135,22 +134,17 @@
 [filterOriginal]	lim	45146
 [filterOriginal]	aka	45068
 [filterOriginal]	ith	44264
-[Japanese not found]	decisionmaking	44070
+[filterOriginal]	decisionmaking	44070
 [filterChemicals]	pt	43976
 [names]	hamlet	43953
 [Japanese not found]	globalisation	43946
-[Japanese not found]	eschatological	43801
 [abbrevs]	org	43797
-[Japanese not found]	dysplasia	43734
 [filterOriginal]	nagaingon	43731
-[Japanese not found]	hyperplasia	43275
 [names]	basil	43151
 [abbrevs]	som	43150
 [cities]	phoenix	43146
-[Japanese not found]	lignin	42997
 [filterOriginal]	nothin	42742
 [filterOriginal]	entre	42689
-[Japanese not found]	unarm	42680
 [filterOriginal]	ein	42506
 [filterChemicals]	ba	41908
 [filterOriginal]	ol	41889
@@ -179,16 +173,13 @@
 [Japanese not found]	ich	38520
 [filterOriginal]	dc	38515
 [filterOriginal]	os	38383
-[Japanese not found]	tibial	38376
 [Japanese not found]	det	38346
 [abbrevs]	sus	38306
 [names]	ji	38218
 [filterOriginal]	zum	38104
 [languages]	ses	37678
-[Japanese not found]	wholeness	37621
 [filterOriginal]	xix	37466
 [filterOriginal]	oo	37331
-[Japanese not found]	fossa	37313
 [names]	sol	37060
 [filterOriginal]	xviii	37044
 [names]	ai	36923
@@ -214,28 +205,16 @@
 [filterOriginal]	doin	32988
 [abbrevs]	ns	32677
 [filterOriginal]	eine	32253
-[Japanese not found]	asynchronous	32202
-[Japanese not found]	microalgae	32185
-[Japanese not found]	jy	32173
-[Japanese not found]	magnetization	32063
-[Japanese not found]	theoretic	32047
-[Japanese not found]	cometh	32017
-[Japanese not found]	waveguide	31932
+[filterOriginal]	jy	32173
+[filterOriginal]	cometh	32017
 [Japanese not found]	hydrogels	31916
-[Japanese not found]	comme	31810
-[Japanese not found]	rabbinic	31787
-[Japanese not found]	meagre	31659
-[Japanese not found]	connectedness	31555
-[Japanese not found]	novo	31426
-[Japanese not found]	dimensionless	31304
-[Japanese not found]	hermeneutics	31304
-[Japanese not found]	habitus	31297
-[Japanese not found]	intersectionality	31289
+[filterOriginal]	comme	31810
+[filterOriginal]	novo	31426
 [names]	han	31265
 [names]	birthe	31239
 [names]	dharma	31167
 [names]	fu	31136
-[Japanese not found]	sont	31086
+[filterOriginal]	sont	31086
 [Japanese not found]	photocatalytic	31076
 [Japanese not found]	affordances	31015
 [Japanese not found]	sulphate	31003
@@ -315,93 +294,51 @@
 [Japanese not found]	diasporic	28149
 [Japanese not found]	comorbidities	28124
 [Japanese not found]	invariance	27969
-[Japanese not found]	pluralistic	27959
-[Japanese not found]	crowdfunding	27880
-[Japanese not found]	dialogic	27804
-[Japanese not found]	vasculitis	27711
-[Japanese not found]	cognitively	27701
 [names]	hee	27694
-[Japanese not found]	curtly	27687
-[Japanese not found]	flexor	27681
-[Japanese not found]	wid	27676
-[Japanese not found]	extensor	27639
+[filterOriginal]	wid	27676
 [profanityWords]	fucker	27623
-[Japanese not found]	collaboratively	27616
-[Japanese not found]	gaan	27609
+[filterOriginal]	gaan	27609
 [abbrevs]	geo	27588
 [languages]	fo	27577
-[Japanese not found]	keto	27575
 [abbrevs]	hom	27543
-[Japanese not found]	piezoelectric	27515
-[Japanese not found]	forma	27513
-[Japanese not found]	hoarsely	27464
-[Japanese not found]	tha	27452
-[Japanese not found]	alumina	27377
+[filterOriginal]	forma	27513
+[filterOriginal]	tha	27452
 [badWords]	clitoris	27366
-[Japanese not found]	ulnar	27331
-[Japanese not found]	bilayer	27300
-[Japanese not found]	disorganize	27291
-[Japanese not found]	interactional	27275
 [names]	bei	27194
 [Japanese not found]	standardised	27167
-[Japanese not found]	wryly	27078
 [Japanese not found]	mindedness	27012
-[Japanese not found]	intersectional	26985
 [languages]	mai	26969
 [Japanese not found]	shifter	26945
 [filterChemicals]	cl	26922
-[Japanese not found]	nach	26885
-[Japanese not found]	regularization	26881
-[Japanese not found]	intergroup	26866
-[Japanese not found]	carboxylic	26857
-[Japanese not found]	lookin	26845
-[Japanese not found]	mais	26840
+[filterOriginal]	nach	26885
+[filterOriginal]	lookin	26845
+[filterOriginal]	mais	26840
 [languages]	aa	26816
-[Japanese not found]	mins	26802
-[Japanese not found]	neuroimaging	26795
-[Japanese not found]	dyad	26779
-[Japanese not found]	droit	26763
-[Japanese not found]	quam	26742
-[Japanese not found]	liminal	26738
-[Japanese not found]	voor	26723
+[filterOriginal]	mins	26802
+[filterOriginal]	droit	26763
+[filterOriginal]	quam	26742
+[filterOriginal]	voor	26723
 [names]	savanna	26723
-[Japanese not found]	quantifier	26670
-[Japanese not found]	agro	26663
-[Japanese not found]	ei	26661
-[Japanese not found]	jou	26646
-[Japanese not found]	vel	26632
-[Japanese not found]	septal	26624
+[filterOriginal]	agro	26663
+[filterOriginal]	ei	26661
+[filterOriginal]	jou	26646
+[filterOriginal]	vel	26632
 [Japanese not found]	characterisation	26623
 [names]	august	26617
-[Japanese not found]	thrombus	26616
-[Japanese not found]	somethin	26559
+[filterOriginal]	somethin	26559
 [Japanese not found]	maximise	26528
-[Japanese not found]	cationic	26493
-[Japanese not found]	cryptocurrency	26491
 [languages]	wo	26437
-[Japanese not found]	powiadam	26433
+[filterOriginal]	powiadam	26433
 [names]	val	26408
 [filterNumbers]	hundredth	26365
-[Japanese not found]	isomorphism	26319
-[Japanese not found]	decolonization	26300
-[Japanese not found]	hydrological	26284
-[Japanese not found]	ci	26273
-[Japanese not found]	aimlessly	26245
-[Japanese not found]	trapping	26214
+[filterOriginal]	ci	26273
 [Japanese not found]	marginalised	26186
-[Japanese not found]	cosmopolitanism	26137
 [cities]	chile	26105
-[Japanese not found]	authorial	26036
-[Japanese not found]	trailhead	26030
-[Japanese not found]	osteotomy	25952
 [Japanese not found]	mobilisation	25869
 [languages]	shi	25861
-[Japanese not found]	cryptographic	25800
-[Japanese not found]	truthfulness	25761
-[Japanese not found]	ent	25729
+[filterOriginal]	ent	25729
 [badWords]	dildo	25729
 [Japanese not found]	utilisation	25720
-[Japanese not found]	lakh	25689
 [Japanese not found]	kindling	25672
 [Japanese not found]	maar	25657
 [Japanese not found]	unhelpful	25655
