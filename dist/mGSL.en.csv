@@ -607,7 +607,7 @@ fine,良い|罰金
 wrong,間違った
 shoulder,肩
 charge,請求する|突撃|充電
-wind,風
+wind,風|巻く
 eye,目
 pressure,圧力
 patient,患者|我慢強い
@@ -741,7 +741,7 @@ dream,夢
 center,中心
 horse,馬
 kill,殺す
-bank,銀行
+bank,銀行|土手
 shift,移す|変化
 couple,カップル|2つ
 identity,正体|身元
@@ -1040,7 +1040,7 @@ drop,落ちる
 relevant,関連した
 relation,関係
 benefit,利益
-match,試合
+match,試合|合う
 guard,守る
 admit,認める
 arise,生じる
@@ -1061,7 +1061,7 @@ alternative,代替
 soil,土壌
 guess,推測する
 worth,価値がある
-spring,泉
+spring,泉|春|バネ
 daily,毎日の
 agency,代理店
 tax,税金
@@ -1450,7 +1450,7 @@ angle,角度
 tall,高い
 platform,プラットフォーム
 equipment,装置
-tear,涙
+tear,涙|裂く
 definitely,確かに
 alive,生きている
 apart,離れて
@@ -1620,7 +1620,7 @@ stomach,胃
 carbon,炭素
 weather,天気
 specifically,具体的に
-bow,おじぎ
+bow,おじぎ|弓
 differ,異なる
 priest,司祭
 smooth,滑らかな
